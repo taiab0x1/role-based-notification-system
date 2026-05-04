@@ -21,12 +21,12 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-/**
- * ConnectionManager Class
- * Manages active WebSocket connections for real-time notification delivery.
- * Design Decision: Stores connections by user_id to support multi-device sessions
- * and targeted delivery.
- */
+"""
+ConnectionManager Class
+Manages active WebSocket connections for real-time notification delivery.
+Design Decision: Stores connections by user_id to support multi-device sessions
+and targeted delivery.
+"""
 class ConnectionManager:
     def __init__(self):
         # Dictionary mapping user_id to a list of their active WebSocket connections
@@ -69,11 +69,11 @@ class ConnectionManager:
 
 manager = ConnectionManager()
 
-/**
- * Database Seeding
- * Pre-populates the database with 6 users across 5 different roles for demo purposes.
- * This runs automatically on application startup if the user table is empty.
- */
+"""
+Database Seeding
+Pre-populates the database with 6 users across 5 different roles for demo purposes.
+This runs automatically on application startup if the user table is empty.
+"""
 @app.on_event("startup")
 def seed_db():
     db = next(get_db())

@@ -50,7 +50,7 @@ A premium, real-time notification system built with FastAPI and React. This syst
    ```bash
    uvicorn main:app --reload
    ```
-   The backend will be running at `http://localhost:8000`.
+   The backend will be running at `http://localhost:8005`.
 
 ### 2. Frontend Setup
 1. Navigate to the `frontend` directory:
