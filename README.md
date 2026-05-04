@@ -91,4 +91,4 @@ A premium, real-time notification system built with FastAPI and React. This syst
     └── package.json       # Frontend dependencies
 ```
 
-Built with ❤️ by Antigravity.
+---
