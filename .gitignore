@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+dist/
+.vite/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Database
+*.sqlite3
+*.db
+notifications.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
